@@ -116,8 +116,9 @@ const Footer = () => {
               </li>
               <li className="leading-relaxed">
                 <strong className="text-white">Noida Office:</strong><br />
-                617, Wave Silver Tower,<br />
-                Sector – 18, Noida, 201301
+                O - 1112 & 1113, Gaur City Centre,<br />
+                Sector - 4, Gr. Noida West,<br />
+                Gautam Budhha Nagar - 201318
               </li>
               <li className="leading-relaxed mt-1 sm:mt-2">
                 <strong className="text-white">Chandigarh Office:</strong><br />

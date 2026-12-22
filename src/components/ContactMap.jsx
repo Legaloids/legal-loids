@@ -20,9 +20,9 @@ const OFFICES = [
     title: 'Legaloids Law Offices – Head Office',
   },
   {
-    lat: 28.5717216,
-    lng: 77.3246219,
-    address: '617, Wave Silver Tower, Sector – 18, Noida, 201301',
+    lat: 28.605421,
+    lng: 77.427445,
+    address: 'O - 1112 & 1113, Gaur City Centre, Sector - 4, Gr. Noida West, Gautam Budhha Nagar - 201318',
     title: 'Legaloids Law Offices – Noida Office',
   },
   {
