@@ -14,12 +14,6 @@ L.Icon.Default.mergeOptions({
 // Office locations
 const OFFICES = [
   {
-    lat: 28.496889,
-    lng: 77.085305,
-    address: 'Unit 410 – Tower - A, Enkay Towers, Phase V, Sector 19, Udyog Vihar, Gurugram',
-    title: 'Legaloids Law Offices – Head Office',
-  },
-  {
     lat: 28.605421,
     lng: 77.427445,
     address: 'O - 1112 & 1113, Gaur City Centre, Sector - 4, Gr. Noida West, Gautam Budhha Nagar - 201318',
@@ -33,7 +27,7 @@ const OFFICES = [
   },
 ];
 
-// Center on Head Office (Gurugram); FitBounds adjusts to all markers
+// Center on Noida Office; FitBounds adjusts to all markers
 const MAP_CENTER = [OFFICES[0].lat, OFFICES[0].lng];
 
 function FitBounds({ offices, isMobile }) {
