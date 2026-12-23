@@ -266,8 +266,8 @@ const Navbar = () => {
             <div className="space-y-5 text-primary-200">
               <div>
                 <p className="text-sm font-semibold text-white mb-3 tracking-wide uppercase">Contact Us</p>
-                <p className="text-sm leading-relaxed">Unit 410 – Tower - A, Enkay Towers</p>
-                <p className="text-sm leading-relaxed">Phase V, Sector 19, Udyog Vihar, Gurugram</p>
+                <p className="text-sm leading-relaxed">O - 1112 & 1113, Gaur City Centre</p>
+                <p className="text-sm leading-relaxed">Sector - 4, Gr. Noida West, Gautam Budhha Nagar - 201318</p>
               </div>
               <div>
                 <a
