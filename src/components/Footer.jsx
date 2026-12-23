@@ -110,14 +110,10 @@ const Footer = () => {
             <h4 className="text-base sm:text-lg font-semibold text-white mb-4 sm:mb-6 uppercase tracking-wider">Contact Information</h4>
             <ul className="space-y-2 sm:space-y-3 text-primary-200 text-xs sm:text-sm">
               <li className="leading-relaxed">
-                <strong className="text-white">Head Office:</strong><br />
-                Unit 410 – Tower - A, Enkay Towers,<br />
-                Phase V, Sector 19, Udyog Vihar, Gurugram
-              </li>
-              <li className="leading-relaxed">
                 <strong className="text-white">Noida Office:</strong><br />
-                617, Wave Silver Tower,<br />
-                Sector – 18, Noida, 201301
+                O - 1112 & 1113, Gaur City Centre,<br />
+                Sector - 4, Gr. Noida West,<br />
+                Gautam Budhha Nagar - 201318
               </li>
               <li className="leading-relaxed mt-1 sm:mt-2">
                 <strong className="text-white">Chandigarh Office:</strong><br />

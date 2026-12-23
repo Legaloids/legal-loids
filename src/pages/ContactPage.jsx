@@ -97,16 +97,11 @@ const ContactPage = () => {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-1">Head Office</h3>
+                    <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-1">Noida Office</h3>
                     <p className="text-xs sm:text-sm text-gray-600">
-                      Unit 410 – Tower - A, Enkay Towers,<br />
-                      Phase V, Sector 19, Udyog Vihar,<br />
-                      Gurugram
-                    </p>
-                    <p className="text-xs sm:text-sm text-gray-600 mt-2 sm:mt-3">
-                      <strong>Noida Office:</strong><br />
-                      617, Wave Silver Tower,<br />
-                      Sector – 18, Noida, 201301
+                      O - 1112 & 1113, Gaur City Centre,<br />
+                      Sector - 4, Gr. Noida West,<br />
+                      Gautam Budhha Nagar - 201318
                     </p>
                     <p className="text-xs sm:text-sm text-gray-600 mt-2 sm:mt-3">
                       <strong>Chandigarh Office:</strong><br />
@@ -272,7 +267,7 @@ const ContactPage = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6">Find Us</h2>
           <p className="text-sm sm:text-base text-gray-600 mb-6 max-w-2xl">
-            Head Office: Unit 410 – Tower - A, Enkay Towers, Phase V, Sector 19, Udyog Vihar, Gurugram
+            Noida Office: O - 1112 & 1113, Gaur City Centre, Sector - 4, Gr. Noida West, Gautam Budhha Nagar - 201318
           </p>
           <ContactMap />
         </div>
